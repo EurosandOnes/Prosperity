@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T01:06:34.128934+00:00",
+  "generated_at": "2026-11-28T15:03:10.390650+00:00",
   "stats": {
     "total_roles": 7,
     "hot_roles": 3,
@@ -888,7 +888,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-11-28T01:04:27.712600+00:00",
+      "scraped_at": "2026-11-28T15:01:14.881928+00:00",
       "dedup_hash": "d9ca2e90a226"
     },
     {
@@ -910,7 +910,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-11-28T01:04:27.708962+00:00",
+      "scraped_at": "2026-11-28T15:01:14.879707+00:00",
       "dedup_hash": "96de1b0f34ee"
     },
     {
@@ -932,7 +932,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-11-28T01:04:27.707632+00:00",
+      "scraped_at": "2026-11-28T15:01:14.878809+00:00",
       "dedup_hash": "062a3cbd6089"
     },
     {
@@ -954,7 +954,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-11-28T01:04:27.709889+00:00",
+      "scraped_at": "2026-11-28T15:01:14.880278+00:00",
       "dedup_hash": "59a0e3eac806"
     },
     {
@@ -976,7 +976,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-11-28T01:04:27.711775+00:00",
+      "scraped_at": "2026-11-28T15:01:14.881436+00:00",
       "dedup_hash": "7576face2880"
     },
     {
@@ -998,7 +998,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-11-28T01:04:27.716011+00:00",
+      "scraped_at": "2026-11-28T15:01:14.882348+00:00",
       "dedup_hash": "e3f554231b87"
     },
     {
@@ -1020,7 +1020,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-11-28T01:04:27.710880+00:00",
+      "scraped_at": "2026-11-28T15:01:14.880893+00:00",
       "dedup_hash": "4e2f57fbca31"
     }
   ]
