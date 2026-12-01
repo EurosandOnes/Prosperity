@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-01T11:04:51.561775+00:00",
+  "generated_at": "2026-12-01T22:14:11.588726+00:00",
   "stats": {
-    "total_people": 29,
-    "investment_team": 29,
-    "with_linkedin": 29,
+    "total_people": 30,
+    "investment_team": 30,
+    "with_linkedin": 30,
     "funds_covered": 7,
     "errors": []
   },
@@ -32,7 +32,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T10:59:42.225787+00:00"
+      "last_updated": "2026-12-01T22:09:24.904927+00:00"
     },
     {
       "name": "b58a60230",
@@ -45,7 +45,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T10:59:42.225792+00:00"
+      "last_updated": "2026-12-01T22:09:24.904932+00:00"
     },
     {
       "name": "Nathan Benaich",
@@ -58,7 +58,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T11:00:07.336446+00:00"
+      "last_updated": "2026-12-01T22:09:46.183535+00:00"
     },
     {
       "name": "Paula Pastor Castaño",
@@ -71,7 +71,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T11:00:07.336460+00:00"
+      "last_updated": "2026-12-01T22:09:46.183548+00:00"
     },
     {
       "name": "Othmane Sebbouh",
@@ -84,7 +84,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T11:00:07.336465+00:00"
+      "last_updated": "2026-12-01T22:09:46.183552+00:00"
     },
     {
       "name": "Nitarshan Rajkumar",
@@ -97,7 +97,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T11:00:07.336468+00:00"
+      "last_updated": "2026-12-01T22:09:46.183555+00:00"
     },
     {
       "name": "Corina Gurau",
@@ -110,7 +110,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T11:00:07.336471+00:00"
+      "last_updated": "2026-12-01T22:09:46.183558+00:00"
     },
     {
       "name": "Alex Chalmers",
@@ -123,7 +123,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T11:00:07.336475+00:00"
+      "last_updated": "2026-12-01T22:09:46.183560+00:00"
     },
     {
       "name": "5364b985\nlinkedin",
@@ -136,7 +136,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T11:01:03.979104+00:00"
+      "last_updated": "2026-12-01T22:10:40.105568+00:00"
     },
     {
       "name": "linkedin",
@@ -149,7 +149,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T11:01:03.979135+00:00"
+      "last_updated": "2026-12-01T22:10:40.105595+00:00"
     },
     {
       "name": "adrianelloyd\nlinkedin",
@@ -175,7 +175,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T11:01:03.979138+00:00"
+      "last_updated": "2026-12-01T22:10:40.105598+00:00"
     },
     {
       "name": "paulfifield75\nlinkedin",
@@ -201,7 +201,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T11:01:11.748888+00:00"
+      "last_updated": "2026-12-01T22:10:47.905478+00:00"
     },
     {
       "name": "Matt Clifford",
@@ -214,7 +214,7 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T11:02:22.631468+00:00"
+      "last_updated": "2026-12-01T22:11:48.858548+00:00"
     },
     {
       "name": "Managing Partner",
@@ -383,7 +383,20 @@
       "is_investment_team": true,
       "source": "team_page_regex",
       "team_page_url": "",
-      "last_updated": "2026-11-01T10:59:42.225768+00:00"
+      "last_updated": "2026-12-01T22:09:24.904907+00:00"
+    },
+    {
+      "name": "g Associate\n\nLINKEDIN URLS FOUND ON PAGE",
+      "role": "",
+      "seniority": "Other",
+      "fund_id": "backed",
+      "fund_name": "Backed VC",
+      "linkedin_url": "https://linkedin.com/in/andredehaes",
+      "twitter_handle": "",
+      "is_investment_team": true,
+      "source": "team_page_regex",
+      "team_page_url": "",
+      "last_updated": "2026-12-01T22:13:03.198033+00:00"
     }
   ]
 }
