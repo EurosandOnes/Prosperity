@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:20:14.105157+00:00",
+  "generated_at": "2026-12-05T05:58:34.304040+00:00",
   "stats": {
     "total_roles": 10,
     "hot_roles": 10,
@@ -918,7 +918,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-04T20:18:09.463017+00:00",
+      "scraped_at": "2026-12-05T05:56:44.363373+00:00",
       "dedup_hash": "062a3cbd6089"
     },
     {
@@ -940,7 +940,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-04T20:18:09.467461+00:00",
+      "scraped_at": "2026-12-05T05:56:44.370777+00:00",
       "dedup_hash": "7576face2880"
     },
     {
@@ -962,7 +962,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-04T20:18:09.467977+00:00",
+      "scraped_at": "2026-12-05T05:56:44.371649+00:00",
       "dedup_hash": "d9ca2e90a226"
     },
     {
@@ -984,7 +984,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-04T20:18:09.466262+00:00",
+      "scraped_at": "2026-12-05T05:56:44.368759+00:00",
       "dedup_hash": "59a0e3eac806"
     },
     {
@@ -1006,7 +1006,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-04T20:18:09.468425+00:00",
+      "scraped_at": "2026-12-05T05:56:44.372418+00:00",
       "dedup_hash": "e3f554231b87"
     },
     {
@@ -1028,7 +1028,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-04T20:18:09.466869+00:00",
+      "scraped_at": "2026-12-05T05:56:44.369808+00:00",
       "dedup_hash": "4e2f57fbca31"
     },
     {
@@ -1050,7 +1050,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-04T20:18:09.463857+00:00",
+      "scraped_at": "2026-12-05T05:56:44.364568+00:00",
       "dedup_hash": "f677422ee35f"
     },
     {
@@ -1072,7 +1072,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-04T20:18:09.464578+00:00",
+      "scraped_at": "2026-12-05T05:56:44.365772+00:00",
       "dedup_hash": "96de1b0f34ee"
     },
     {
@@ -1094,7 +1094,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-04T20:18:09.465212+00:00",
+      "scraped_at": "2026-12-05T05:56:44.366890+00:00",
       "dedup_hash": "14b4d4100a96"
     },
     {
@@ -1116,7 +1116,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-04T20:18:09.465714+00:00",
+      "scraped_at": "2026-12-05T05:56:44.367805+00:00",
       "dedup_hash": "e9af281a3278"
     }
   ]
