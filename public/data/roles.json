@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T03:14:32.341739+00:00",
+  "generated_at": "2026-12-09T19:59:07.247254+00:00",
   "stats": {
-    "total_roles": 10,
-    "hot_roles": 10,
+    "total_roles": 11,
+    "hot_roles": 11,
     "warm_roles": 0,
     "funds_hiring": 1,
     "sources_used": [
@@ -124,6 +124,16 @@
           "source_url": "https://job-boards.greenhouse.io/air/jobs/4531372009",
           "description": "<div class=\"section page-centered\" data-qa=\"job-description\">\n<h2><strong>Company Description</strong></h2>\n<div>Air is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for gov",
           "seniority": "Platform"
+        },
+        {
+          "title": "Senior UX Researcher",
+          "freshness": "HOT",
+          "freshness_label": "< 1 week",
+          "posted_ago": "today",
+          "source": "greenhouse",
+          "source_url": "https://job-boards.greenhouse.io/air/jobs/4544814009",
+          "description": "<div class=\"section page-centered\" data-qa=\"job-description\">\n<h2><strong>Company Description</strong></h2>\n<div>Air is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for gov",
+          "seniority": "Analyst"
         }
       ]
     },
@@ -918,7 +928,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-09T03:12:29.225192+00:00",
+      "scraped_at": "2026-12-09T19:57:06.160813+00:00",
       "dedup_hash": "062a3cbd6089"
     },
     {
@@ -940,7 +950,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-09T03:12:29.232433+00:00",
+      "scraped_at": "2026-12-09T19:57:06.166797+00:00",
       "dedup_hash": "7576face2880"
     },
     {
@@ -962,7 +972,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-09T03:12:29.233299+00:00",
+      "scraped_at": "2026-12-09T19:57:06.167368+00:00",
       "dedup_hash": "d9ca2e90a226"
     },
     {
@@ -984,7 +994,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-09T03:12:29.230445+00:00",
+      "scraped_at": "2026-12-09T19:57:06.165415+00:00",
       "dedup_hash": "59a0e3eac806"
     },
     {
@@ -1006,7 +1016,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-09T03:12:29.234090+00:00",
+      "scraped_at": "2026-12-09T19:57:06.167865+00:00",
       "dedup_hash": "e3f554231b87"
     },
     {
@@ -1028,7 +1038,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-09T03:12:29.231480+00:00",
+      "scraped_at": "2026-12-09T19:57:06.166141+00:00",
       "dedup_hash": "4e2f57fbca31"
     },
     {
@@ -1050,7 +1060,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-09T03:12:29.226355+00:00",
+      "scraped_at": "2026-12-09T19:57:06.161788+00:00",
       "dedup_hash": "f677422ee35f"
     },
     {
@@ -1072,7 +1082,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-09T03:12:29.227549+00:00",
+      "scraped_at": "2026-12-09T19:57:06.162633+00:00",
       "dedup_hash": "96de1b0f34ee"
     },
     {
@@ -1094,7 +1104,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-09T03:12:29.228632+00:00",
+      "scraped_at": "2026-12-09T19:57:06.163399+00:00",
       "dedup_hash": "14b4d4100a96"
     },
     {
@@ -1116,8 +1126,30 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-09T03:12:29.229518+00:00",
+      "scraped_at": "2026-12-09T19:57:06.163998+00:00",
       "dedup_hash": "e9af281a3278"
+    },
+    {
+      "fund_id": "air-street",
+      "fund_name": "Air Street Capital",
+      "title": "Senior UX Researcher",
+      "description": "<div class=\"section page-centered\" data-qa=\"job-description\">\n<h2><strong>Company Description</strong></h2>\n<div>Air is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for gov",
+      "source": "greenhouse",
+      "source_url": "https://job-boards.greenhouse.io/air/jobs/4544814009",
+      "posted_date": "2026-12-09T13:27:13-05:00",
+      "freshness": "HOT",
+      "freshness_label": "< 1 week",
+      "posted_ago": "today",
+      "location": "Pittsburgh, Pennsylvania, United States",
+      "seniority": "Analyst",
+      "fund_focus": "Pre-seed / Seed",
+      "fund_neighborhood": "London",
+      "fund_aum": "£100M",
+      "fund_map_x": 56.9,
+      "fund_map_y": 15.7,
+      "fund_initials": "AS",
+      "scraped_at": "2026-12-09T19:57:06.164810+00:00",
+      "dedup_hash": "2145d098d1d4"
     }
   ]
 }
