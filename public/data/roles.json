@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T05:05:28.339832+00:00",
+  "generated_at": "2026-12-12T21:34:22.549080+00:00",
   "stats": {
     "total_roles": 10,
     "hot_roles": 1,
@@ -29,7 +29,7 @@
           "title": "Senior UX Researcher",
           "freshness": "HOT",
           "freshness_label": "< 1 week",
-          "posted_ago": "2 days ago",
+          "posted_ago": "3 days ago",
           "source": "greenhouse",
           "source_url": "https://job-boards.greenhouse.io/air/jobs/4544814009",
           "description": "<div class=\"section page-centered\" data-qa=\"job-description\">\n<h2><strong>Company Description</strong></h2>\n<div>Air is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for gov",
@@ -909,7 +909,7 @@
       "posted_date": "2026-12-09T13:27:13-05:00",
       "freshness": "HOT",
       "freshness_label": "< 1 week",
-      "posted_ago": "2 days ago",
+      "posted_ago": "3 days ago",
       "location": "Pittsburgh, Pennsylvania, United States",
       "seniority": "Analyst",
       "fund_focus": "Pre-seed / Seed",
@@ -918,7 +918,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-12T05:03:26.331899+00:00",
+      "scraped_at": "2026-12-12T21:32:26.439394+00:00",
       "dedup_hash": "2145d098d1d4"
     },
     {
@@ -940,7 +940,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-12T05:03:26.328280+00:00",
+      "scraped_at": "2026-12-12T21:32:26.433918+00:00",
       "dedup_hash": "062a3cbd6089"
     },
     {
@@ -962,7 +962,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-12T05:03:26.333155+00:00",
+      "scraped_at": "2026-12-12T21:32:26.441425+00:00",
       "dedup_hash": "7576face2880"
     },
     {
@@ -984,7 +984,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-12T05:03:26.333701+00:00",
+      "scraped_at": "2026-12-12T21:32:26.442273+00:00",
       "dedup_hash": "d9ca2e90a226"
     },
     {
@@ -1006,7 +1006,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-12T05:03:26.334170+00:00",
+      "scraped_at": "2026-12-12T21:32:26.443046+00:00",
       "dedup_hash": "e3f554231b87"
     },
     {
@@ -1028,7 +1028,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-12T05:03:26.332559+00:00",
+      "scraped_at": "2026-12-12T21:32:26.440442+00:00",
       "dedup_hash": "4e2f57fbca31"
     },
     {
@@ -1050,7 +1050,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-12T05:03:26.329154+00:00",
+      "scraped_at": "2026-12-12T21:32:26.435087+00:00",
       "dedup_hash": "f677422ee35f"
     },
     {
@@ -1072,7 +1072,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-12T05:03:26.329933+00:00",
+      "scraped_at": "2026-12-12T21:32:26.436279+00:00",
       "dedup_hash": "96de1b0f34ee"
     },
     {
@@ -1094,7 +1094,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-12T05:03:26.330629+00:00",
+      "scraped_at": "2026-12-12T21:32:26.437383+00:00",
       "dedup_hash": "14b4d4100a96"
     },
     {
@@ -1116,7 +1116,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-12T05:03:26.331179+00:00",
+      "scraped_at": "2026-12-12T21:32:26.438249+00:00",
       "dedup_hash": "e9af281a3278"
     }
   ]
