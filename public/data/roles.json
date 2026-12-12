@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T08:54:16.304140+00:00",
+  "generated_at": "2026-12-12T05:05:28.339832+00:00",
   "stats": {
-    "total_roles": 11,
+    "total_roles": 10,
     "hot_roles": 1,
-    "warm_roles": 10,
+    "warm_roles": 9,
     "funds_hiring": 1,
     "sources_used": [
       "greenhouse"
@@ -29,7 +29,7 @@
           "title": "Senior UX Researcher",
           "freshness": "HOT",
           "freshness_label": "< 1 week",
-          "posted_ago": "1 day ago",
+          "posted_ago": "2 days ago",
           "source": "greenhouse",
           "source_url": "https://job-boards.greenhouse.io/air/jobs/4544814009",
           "description": "<div class=\"section page-centered\" data-qa=\"job-description\">\n<h2><strong>Company Description</strong></h2>\n<div>Air is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for gov",
@@ -63,16 +63,6 @@
           "source": "greenhouse",
           "source_url": "https://job-boards.greenhouse.io/air/jobs/4059064009",
           "description": "<div class=\"section page-centered\" data-qa=\"job-description\">\n<h2><strong>Company Description</strong></h2>\n<div>Air is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for gov",
-          "seniority": "VP"
-        },
-        {
-          "title": "Senior Vice President, Human Resources",
-          "freshness": "WARM",
-          "freshness_label": "< 1 month",
-          "posted_ago": "1 week ago",
-          "source": "greenhouse",
-          "source_url": "https://job-boards.greenhouse.io/air/jobs/4278398009",
-          "description": "<div class=\"section page-centered\" data-qa=\"job-description\">\n<h2><strong>Company Description</strong></h2>\n<div>\n<p>Air is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for",
           "seniority": "VP"
         },
         {
@@ -919,7 +909,7 @@
       "posted_date": "2026-12-09T13:27:13-05:00",
       "freshness": "HOT",
       "freshness_label": "< 1 week",
-      "posted_ago": "1 day ago",
+      "posted_ago": "2 days ago",
       "location": "Pittsburgh, Pennsylvania, United States",
       "seniority": "Analyst",
       "fund_focus": "Pre-seed / Seed",
@@ -928,7 +918,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-11T08:52:27.471387+00:00",
+      "scraped_at": "2026-12-12T05:03:26.331899+00:00",
       "dedup_hash": "2145d098d1d4"
     },
     {
@@ -950,7 +940,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-11T08:52:27.465851+00:00",
+      "scraped_at": "2026-12-12T05:03:26.328280+00:00",
       "dedup_hash": "062a3cbd6089"
     },
     {
@@ -972,7 +962,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-11T08:52:27.474336+00:00",
+      "scraped_at": "2026-12-12T05:03:26.333155+00:00",
       "dedup_hash": "7576face2880"
     },
     {
@@ -994,30 +984,8 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-11T08:52:27.475196+00:00",
+      "scraped_at": "2026-12-12T05:03:26.333701+00:00",
       "dedup_hash": "d9ca2e90a226"
-    },
-    {
-      "fund_id": "air-street",
-      "fund_name": "Air Street Capital",
-      "title": "Senior Vice President, Human Resources",
-      "description": "<div class=\"section page-centered\" data-qa=\"job-description\">\n<h2><strong>Company Description</strong></h2>\n<div>\n<p>Air is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for",
-      "source": "greenhouse",
-      "source_url": "https://job-boards.greenhouse.io/air/jobs/4278398009",
-      "posted_date": "2026-12-03T15:17:08-05:00",
-      "freshness": "WARM",
-      "freshness_label": "< 1 month",
-      "posted_ago": "1 week ago",
-      "location": "Arlington, Virginia, United States",
-      "seniority": "VP",
-      "fund_focus": "Pre-seed / Seed",
-      "fund_neighborhood": "London",
-      "fund_aum": "£100M",
-      "fund_map_x": 56.9,
-      "fund_map_y": 15.7,
-      "fund_initials": "AS",
-      "scraped_at": "2026-12-11T08:52:27.472311+00:00",
-      "dedup_hash": "59a0e3eac806"
     },
     {
       "fund_id": "air-street",
@@ -1038,7 +1006,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-11T08:52:27.475992+00:00",
+      "scraped_at": "2026-12-12T05:03:26.334170+00:00",
       "dedup_hash": "e3f554231b87"
     },
     {
@@ -1060,7 +1028,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-11T08:52:27.473364+00:00",
+      "scraped_at": "2026-12-12T05:03:26.332559+00:00",
       "dedup_hash": "4e2f57fbca31"
     },
     {
@@ -1082,7 +1050,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-11T08:52:27.467067+00:00",
+      "scraped_at": "2026-12-12T05:03:26.329154+00:00",
       "dedup_hash": "f677422ee35f"
     },
     {
@@ -1104,7 +1072,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-11T08:52:27.468296+00:00",
+      "scraped_at": "2026-12-12T05:03:26.329933+00:00",
       "dedup_hash": "96de1b0f34ee"
     },
     {
@@ -1126,7 +1094,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-11T08:52:27.469370+00:00",
+      "scraped_at": "2026-12-12T05:03:26.330629+00:00",
       "dedup_hash": "14b4d4100a96"
     },
     {
@@ -1148,7 +1116,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-11T08:52:27.470253+00:00",
+      "scraped_at": "2026-12-12T05:03:26.331179+00:00",
       "dedup_hash": "e9af281a3278"
     }
   ]
