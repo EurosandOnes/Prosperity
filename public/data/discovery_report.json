@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-12-07T12:45:47.913381+00:00",
+  "run_at": "2026-12-14T18:37:15.155862+00:00",
   "total_funds_discovered": 56,
   "with_ats_detected": 13,
   "with_linkedin": 0,
@@ -14,8 +14,8 @@
     {
       "name": "Atomico",
       "sources": [
-        "gilion",
-        "seed_list"
+        "seed_list",
+        "gilion"
       ],
       "confidence": 1.0,
       "ats": "none"
@@ -23,8 +23,8 @@
     {
       "name": "Balderton Capital",
       "sources": [
-        "gilion",
-        "seed_list"
+        "seed_list",
+        "gilion"
       ],
       "confidence": 1.0,
       "ats": "balderton"
