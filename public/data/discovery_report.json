@@ -1,9 +1,9 @@
 {
-  "run_at": "2026-12-14T18:37:15.155862+00:00",
+  "run_at": "2026-12-21T10:09:42.755920+00:00",
   "total_funds_discovered": 56,
   "with_ats_detected": 13,
   "with_linkedin": 0,
-  "with_careers_url": 11,
+  "with_careers_url": 13,
   "sources_scraped": [
     "gilion",
     "seedtable",
