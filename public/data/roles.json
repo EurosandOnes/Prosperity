@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:41:38.834975+00:00",
+  "generated_at": "2026-12-27T21:55:37.933982+00:00",
   "stats": {
     "total_roles": 9,
     "hot_roles": 0,
@@ -109,7 +109,7 @@
           "title": "Vice President of Communications & Media Outreach",
           "freshness": "WARM",
           "freshness_label": "< 1 month",
-          "posted_ago": "1 week ago",
+          "posted_ago": "2 weeks ago",
           "source": "greenhouse",
           "source_url": "https://job-boards.greenhouse.io/air/jobs/4550033009",
           "description": "<div class=\"section page-centered\" data-qa=\"job-description\">\n<h2><strong>Company Description</strong></h2>\n<div>\n<p>Air is the leader in Enterprise Readiness. Our mission is to establish readiness as a real-time condition that is continuously achieved. Today, a dangerous Readiness Gap exists between what the front line needs and what is delivered. Our AI-native platform, Air Enterprise Readiness, aligns development, production, delivery, and sustainment into one coordinated execution system for",
@@ -908,7 +908,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-27T12:39:50.621259+00:00",
+      "scraped_at": "2026-12-27T21:53:35.039508+00:00",
       "dedup_hash": "7576face2880"
     },
     {
@@ -930,7 +930,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-27T12:39:50.621863+00:00",
+      "scraped_at": "2026-12-27T21:53:35.040090+00:00",
       "dedup_hash": "d9ca2e90a226"
     },
     {
@@ -952,7 +952,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-27T12:39:50.622402+00:00",
+      "scraped_at": "2026-12-27T21:53:35.040602+00:00",
       "dedup_hash": "e3f554231b87"
     },
     {
@@ -974,7 +974,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-27T12:39:50.615686+00:00",
+      "scraped_at": "2026-12-27T21:53:35.034162+00:00",
       "dedup_hash": "f677422ee35f"
     },
     {
@@ -996,7 +996,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-27T12:39:50.616757+00:00",
+      "scraped_at": "2026-12-27T21:53:35.035203+00:00",
       "dedup_hash": "96de1b0f34ee"
     },
     {
@@ -1018,7 +1018,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-27T12:39:50.618443+00:00",
+      "scraped_at": "2026-12-27T21:53:35.036836+00:00",
       "dedup_hash": "14b4d4100a96"
     },
     {
@@ -1040,7 +1040,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-27T12:39:50.619056+00:00",
+      "scraped_at": "2026-12-27T21:53:35.037434+00:00",
       "dedup_hash": "e9af281a3278"
     },
     {
@@ -1062,7 +1062,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-27T12:39:50.619880+00:00",
+      "scraped_at": "2026-12-27T21:53:35.038211+00:00",
       "dedup_hash": "2145d098d1d4"
     },
     {
@@ -1075,7 +1075,7 @@
       "posted_date": "2026-12-13T15:45:52-05:00",
       "freshness": "WARM",
       "freshness_label": "< 1 month",
-      "posted_ago": "1 week ago",
+      "posted_ago": "2 weeks ago",
       "location": "Arlington, Virginia, United States",
       "seniority": "VP",
       "fund_focus": "Pre-seed / Seed",
@@ -1084,7 +1084,7 @@
       "fund_map_x": 56.9,
       "fund_map_y": 15.7,
       "fund_initials": "AS",
-      "scraped_at": "2026-12-27T12:39:50.620579+00:00",
+      "scraped_at": "2026-12-27T21:53:35.038876+00:00",
       "dedup_hash": "7ac295dca5f0"
     }
   ]
